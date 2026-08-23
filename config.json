@@ -1,0 +1,67 @@
+{
+	"author": "Zvine",
+	"name": "upgrade",
+	"packs": {
+		"behaviorPack": "./packs/BP",
+		"resourcePack": ""
+	},
+	"regolith": {
+		"dataPath": "./packs/data",
+		"filterDefinitions": {
+			"image_tint": {
+				"url": "github.com/Alien-Edds/Regolith-Filters",
+				"version": "b03e4cc9916bf672190721f7efa288b1a3f54432"
+			},
+			"js_obfuscator": {
+				"url": "github.com/lightyisreal/regolith-filters",
+				"version": "14468b41cb9b716901803fbcd958cdefd02d8b59"
+			},
+			"mcaddon": {
+				"url": "github.com/lightyisreal/regolith-filters",
+				"version": "14468b41cb9b716901803fbcd958cdefd02d8b59"
+			},
+			"rolldown": {
+				"url": "github.com/lightyisreal/regolith-filters",
+				"version": "14468b41cb9b716901803fbcd958cdefd02d8b59"
+			}
+		},
+		"formatVersion": "1.8.0",
+		"profiles": {
+			"build": {
+				"export": {
+					"build": "standard",
+					"readOnly": false,
+					"target": "local"
+				},
+				"filters": [
+					{
+						"filter": "rolldown",
+						"settings": {
+							"output": {
+								"preserveModules": true
+							}
+						}
+					}
+				]
+			},
+			"default": {
+				"export": {
+					"build": "standard",
+					"readOnly": false,
+					"target": "development"
+				},
+				"filters": [
+					{
+						"filter": "rolldown",
+						"settings": {
+							"output": {
+								"preserveModules": true
+							}
+						}
+					}
+			
+				]
+			}
+		}
+	}
+}
