@@ -17,7 +17,7 @@ function refillFireworks(player: Player) {
   const slot = container.getSlot(player.selectedSlotIndex);
   if (!slot.hasItem()) return;
   if (slot.typeId !== "minecraft:firework_rocket") return;
-  if (slot.amount < 63) {
+  if (slot.amount < 64) {
     slot.amount = 64;
   }
 }
